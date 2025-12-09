@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TPV": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

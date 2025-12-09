@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jorda\\OneDrive\\Escritorio\\FP\\Programaci\u00F3n\\Ejercicios\\TPV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2398CA36-2F17-4AA3-8CFD-B74502F88208}|TPV\\TPV.csproj|c:\\users\\jorda\\onedrive\\escritorio\\fp\\programaci\u00F3n\\ejercicios\\tpv\\tpv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2398CA36-2F17-4AA3-8CFD-B74502F88208}|TPV\\TPV.csproj|solutionrelative:tpv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2398CA36-2F17-4AA3-8CFD-B74502F88208}|TPV\\TPV.csproj|c:\\users\\jorda\\onedrive\\escritorio\\fp\\programaci\u00F3n\\ejercicios\\tpv\\tpv\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2398CA36-2F17-4AA3-8CFD-B74502F88208}|TPV\\TPV.csproj|solutionrelative:tpv\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2398CA36-2F17-4AA3-8CFD-B74502F88208}|TPV\\TPV.csproj|c:\\users\\jorda\\onedrive\\escritorio\\fp\\programaci\u00F3n\\ejercicios\\tpv\\tpv\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2398CA36-2F17-4AA3-8CFD-B74502F88208}|TPV\\TPV.csproj|solutionrelative:tpv\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2398CA36-2F17-4AA3-8CFD-B74502F88208}|TPV\\TPV.csproj|c:\\users\\jorda\\onedrive\\escritorio\\fp\\programaci\u00F3n\\ejercicios\\tpv\\tpv\\lineaventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2398CA36-2F17-4AA3-8CFD-B74502F88208}|TPV\\TPV.csproj|solutionrelative:tpv\\lineaventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\OneDrive\\Escritorio\\FP\\Programaci\u00F3n\\Ejercicios\\TPV\\TPV\\Ticket.cs",
+              "RelativeDocumentMoniker": "TPV\\Ticket.cs",
+              "ToolTip": "C:\\Users\\jorda\\OneDrive\\Escritorio\\FP\\Programaci\u00F3n\\Ejercicios\\TPV\\TPV\\Ticket.cs",
+              "RelativeToolTip": "TPV\\Ticket.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T20:30:46.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LineaVenta.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\OneDrive\\Escritorio\\FP\\Programaci\u00F3n\\Ejercicios\\TPV\\TPV\\LineaVenta.cs",
+              "RelativeDocumentMoniker": "TPV\\LineaVenta.cs",
+              "ToolTip": "C:\\Users\\jorda\\OneDrive\\Escritorio\\FP\\Programaci\u00F3n\\Ejercicios\\TPV\\TPV\\LineaVenta.cs",
+              "RelativeToolTip": "TPV\\LineaVenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T20:30:38.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\OneDrive\\Escritorio\\FP\\Programaci\u00F3n\\Ejercicios\\TPV\\TPV\\Producto.cs",
+              "RelativeDocumentMoniker": "TPV\\Producto.cs",
+              "ToolTip": "C:\\Users\\jorda\\OneDrive\\Escritorio\\FP\\Programaci\u00F3n\\Ejercicios\\TPV\\TPV\\Producto.cs",
+              "RelativeToolTip": "TPV\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T20:29:44.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\OneDrive\\Escritorio\\FP\\Programaci\u00F3n\\Ejercicios\\TPV\\TPV\\Program.cs",
+              "RelativeDocumentMoniker": "TPV\\Program.cs",
+              "ToolTip": "C:\\Users\\jorda\\OneDrive\\Escritorio\\FP\\Programaci\u00F3n\\Ejercicios\\TPV\\TPV\\Program.cs",
+              "RelativeToolTip": "TPV\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T20:28:27.843Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
